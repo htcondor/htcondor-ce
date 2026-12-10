@@ -2,7 +2,7 @@
 #define gitrev osg
 
 Name: htcondor-ce
-Version: 25.7.0
+Version: 25.15.15
 Release: 1%{?gitrev:.%{gitrev}git}%{?dist}
 Summary: A framework to run HTCondor as a CE
 BuildArch: noarch
@@ -521,6 +521,12 @@ getent passwd condorce_webapp >/dev/null || \
 %{_localstatedir}/www/wsgi-scripts/htcondor-ce/htcondor-ce-registry.wsgi
 
 %changelog
+* Wed Dec 09 2026 Tim Theisen <tim@cs.wisc.edu> - 25.15.15-1
+- Fix to support Slurm 26
+
+* Wed Dec 09 2026 Tim Theisen <tim@cs.wisc.edu> - 25.0.15-1
+- Fix to support Slurm 26
+
 * Thu Mar 12 2026 Tim Theisen <tim@cs.wisc.edu> - 25.7.0-1
 - Avoids confusing error messages when no routes are defined
 
