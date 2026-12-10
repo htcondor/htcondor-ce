@@ -34,6 +34,12 @@ HTCondor-CE 26 Version History
 This section contains release notes for each version of HTCondor-CE 26.
 Full HTCondor-CE version history can be found on [GitHub](https://github.com/htcondor/htcondor-ce/releases).
 
+### **December 10, 2026:** 26.0.3 ###
+
+[This release](https://github.com/htcondor/htcondor-ce/releases/tag/v26.0.3) includes the following new features:
+
+-   Update to support Slurm 26
+
 ### **November 12, 2026:** 26.0.1 ###
 
 [This release](https://github.com/htcondor/htcondor-ce/releases/tag/v26.0.1) includes the following new features:

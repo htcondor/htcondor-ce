@@ -45,6 +45,18 @@ HTCondor-CE 25 Version History
 This section contains release notes for each version of HTCondor-CE 25.
 Full HTCondor-CE version history can be found on [GitHub](https://github.com/htcondor/htcondor-ce/releases).
 
+### **December 10, 2026:** 25.15.15 ###
+
+[This release](https://github.com/htcondor/htcondor-ce/releases/tag/v25.15.15) includes the following new features:
+
+-   Update to support Slurm 26
+
+### **December 10, 2026:** 25.0.15 ###
+
+[This release](https://github.com/htcondor/htcondor-ce/releases/tag/v25.0.15) includes the following new features:
+
+-   Update to support Slurm 26
+
 ### **March 12, 2026:** 25.7.0 ###
 
 [This release](https://github.com/htcondor/htcondor-ce/releases/tag/v25.7.0) includes the following new features:
