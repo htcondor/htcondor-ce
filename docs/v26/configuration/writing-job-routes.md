@@ -51,7 +51,7 @@ Each route needs to indicate the type of batch system that jobs should be routed
 For HTCondor batch systems, the `UNIVERSE` command or `TargetUniverse` attribute needs to be set to `"VANILLA"` or `5`,
 respectively.
 For all other batch systems, the `GridResource` attribute needs to be set to `"batch <batch system>"`
-(where `<batch system>` can be one of `pbs`, `slurm`, `lsf`, or `sge`).
+(where `<batch system>` can be one of `pbs`, `slurm`, or `lsf`).
 
 
 ```hl_lines="2 6 7"

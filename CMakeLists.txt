@@ -125,7 +125,6 @@ install(FILES
   config/02-ce-condor.conf
   config/02-ce-pbs.conf
   config/02-ce-lsf.conf
-  config/02-ce-sge.conf
   config/02-ce-slurm.conf
   config/02-ce-bosco.conf
   config/03-managed-fork.conf
@@ -147,7 +146,6 @@ install(FILES
   config/02-ce-condor-defaults.conf
   config/02-ce-pbs-defaults.conf
   config/02-ce-lsf-defaults.conf
-  config/02-ce-sge-defaults.conf
   config/02-ce-slurm-defaults.conf
   config/02-ce-bosco-defaults.conf
   config/03-managed-fork-defaults.conf
