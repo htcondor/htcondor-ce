@@ -1679,7 +1679,7 @@ and in the ClassAd of the routed job, which can be vieweed with
 For HTCondor batch systems, the <code>UNIVERSE</code> command or <code>TargetUniverse</code> attribute needs to be set to <code>"VANILLA"</code> or <code>5</code>,
 respectively.
 For all other batch systems, the <code>GridResource</code> attribute needs to be set to <code>"batch &lt;batch system&gt;"</code>
-(where <code>&lt;batch system&gt;</code> can be one of <code>pbs</code>, <code>slurm</code>, <code>lsf</code>, or <code>sge</code>).</p>
+(where <code>&lt;batch system&gt;</code> can be one of <code>pbs</code>, <code>slurm</code>, or <code>lsf</code>).</p>
 <div class="highlight"><pre><span></span><code>JOB_ROUTER_ROUTE_Condor_Pool @=jrt
 <span class="hll">  UNIVERSE VANILLA
 </span>@jrt
