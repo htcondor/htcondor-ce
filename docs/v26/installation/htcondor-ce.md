@@ -62,7 +62,6 @@ Installing HTCondor-CE
 
     | If your batch system is... | Then use the following package... |
     |:---------------------------|:----------------------------------|
-    | Grid Engine                | `htcondor-ce-sge`                      |
     | HTCondor                   | `htcondor-ce-condor`                   |
     | LSF                        | `htcondor-ce-lsf`                      |
     | PBS/Torque                 | `htcondor-ce-pbs`                      |

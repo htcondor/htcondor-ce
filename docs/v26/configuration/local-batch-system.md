@@ -32,7 +32,6 @@ set the corresponding `*_binpath` variable in `/etc/blah.config` to the director
 |--------------------------------|---------------------------------------------------------|
 | LSF                            | `lsf_binpath`                                           |
 | PBS/Torque                     | `pbs_binpath`                                           |
-| SGE                            | `sge_binpath`                                           |
 | Slurm                          | `slurm_binpath`                                         |
 
 For example, if your Slurm binaries (e.g. `sbatch`) exist in `/opt/slurm/bin`, you would set the following:
