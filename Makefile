@@ -116,24 +116,22 @@ CE_CONFIG_FILES := \
 	config/02-ce-condor.conf \
 	config/02-ce-lsf.conf \
 	config/02-ce-pbs.conf \
-	config/02-ce-sge.conf \
 	config/02-ce-slurm.conf \
 	config/03-managed-fork.conf \
 	contrib/apelscripts/50-ce-apel.conf
 
 CE_DEFAULT_CONFIG_FILES := \
 	config/01-ce-audit-payloads-defaults.conf \
-        config/01-ce-router-defaults.conf \
-        config/01-pilot-env-defaults.conf \
+	config/01-ce-router-defaults.conf \
+	config/01-pilot-env-defaults.conf \
 	config/02-ce-bosco-defaults.conf \
 	config/02-ce-condor-defaults.conf \
 	config/02-ce-lsf-defaults.conf \
 	config/02-ce-pbs-defaults.conf \
-	config/02-ce-sge-defaults.conf \
 	config/02-ce-slurm-defaults.conf \
 	config/03-managed-fork-defaults.conf \
 	config/05-ce-auth-defaults.conf \
-        config/05-ce-health-defaults.conf \
+	config/05-ce-health-defaults.conf \
 	contrib/apelscripts/50-ce-apel-defaults.conf
 
 CE_MAP_FILES := \
@@ -209,19 +207,19 @@ VIEW_DEFAULT_CONFIG_FILES := \
 
 PYTHON_FILES := \
 	contrib/bosco/bosco-cluster-remote-hosts.py \
-        src/verify_ce_config.py \
-        src/condor_ce_view \
-        src/condor_ce_trace \
-        src/condor_ce_run \
-        src/condor_ce_register \
-        src/condor_ce_host_network_check \
-        src/condor_ce_info_status \
-        src/condor_ce_jobmetrics \
-        src/condor_ce_router_defaults \
-        src/condor_ce_scitoken_exchange \
-        src/gratia_cleanup.py \
-        src/condor_ce_metric \
-        src/collector_to_agis \
+	src/verify_ce_config.py \
+	src/condor_ce_view \
+	src/condor_ce_trace \
+	src/condor_ce_run \
+	src/condor_ce_register \
+	src/condor_ce_host_network_check \
+	src/condor_ce_info_status \
+	src/condor_ce_jobmetrics \
+	src/condor_ce_router_defaults \
+	src/condor_ce_scitoken_exchange \
+	src/gratia_cleanup.py \
+	src/condor_ce_metric \
+	src/collector_to_agis \
 	src/htcondorce/*.py
 
 # ------------------------------------------------------------------------------

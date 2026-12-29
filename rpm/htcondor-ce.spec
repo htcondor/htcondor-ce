@@ -116,14 +116,6 @@ Requires: %{name} = %{version}-%{release}
 %description lsf
 %{summary}
 
-%package sge
-Group: Applications/System
-Summary: Default routes for submission to SGE
-Requires: %{name} = %{version}-%{release}
-
-%description sge
-%{summary}
-
 %package slurm
 Group: Applications/System
 Summary: Default routes for submission to Slurm
@@ -404,12 +396,6 @@ getent passwd condorce_webapp >/dev/null || \
 
 %config(noreplace) %{_sysconfdir}/condor-ce/config.d/02-ce-lsf.conf
 %{_datadir}/condor-ce/config.d/02-ce-lsf-defaults.conf
-
-%files sge
-%defattr(-,root,root,-)
-
-%config(noreplace) %{_sysconfdir}/condor-ce/config.d/02-ce-sge.conf
-%{_datadir}/condor-ce/config.d/02-ce-sge-defaults.conf
 
 %files slurm
 %defattr(-,root,root,-)
